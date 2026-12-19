@@ -1,0 +1,8 @@
+{
+  "name": "ecocine-v2",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx netlify-cli dev --dir public --functions functions --port 8080 --offline"
+  }
+}

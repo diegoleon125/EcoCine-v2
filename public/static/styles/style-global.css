@@ -1,0 +1,33 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Pacifico&display=swap");
+:root{
+    --font-brand: 'Pacifico', cursive;
+    --font-title: 'Oswald', system-ui, sans-serif;
+    --font-text: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    --color-dark: #062914;
+    --color-primary: #0b4121;
+    --color-secondary: #2d7825;
+    --color-tertiary: #8EC247;
+    --color-light: #e7ffe4;
+    --color-white: #fff;
+    --color-highlight: #4fe8c2;
+}
+html {
+    font-family: var(--font-text);
+    color: var(--color-dark);
+}
+h1, h2, h3 {
+    font-family: var(--font-title);
+    color: var(--color-primary);
+}
+.brand {
+    font-family: var(--font-brand);
+    font-weight: 400;
+    color: var(--color-white);
+}
+button {
+    font-family: inherit;
+    font-weight: bold;
+}
+::selection{
+    background-color: var(--color-highlight);
+}
