@@ -4,21 +4,67 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EcoCine</title>
+    <link rel="icon" type="image/png" href="/static/media/favicon.png">
     <link rel="stylesheet" href="/static/styles/style-global.css">
 </head>
 <body>
     <header>
-        <nav>
-            <a href="/" data-link>Inicio</a>
-            <a href="/login" data-link>Login</a>
-            <a href="/registro" data-link>Registro</a>
+        <button class="j-left">
+            <span class="icon icon-menu"></span>
+        </button>
+        <a href="/" data-link class="j-center logo">
+            <img src="/static/media/brand.svg" alt="EcoCine" class="d-none d-sm-block">
+        </a>
+        <nav class="j-right">
+            <a href="/login" data-link>Ingresar</a>
         </nav>
     </header>
 
     <main id="app"></main>
-
+    
     <footer>
-        <p>EcoCine</p>
+        <section id="footer-content">
+            <section>
+                <p class="brand tertiary">EcoCine</p>
+                <p>En Ecocine creemos que el entretenimiento y el cuidado del planeta pueden ir de la mano.</p>
+                <nav class="flex-section">
+                    <a href="https://www.instagram.com/cineplanetoficial/" target="_blank">
+                        <span class="icon icon-ig"></span>
+                    </a>
+                    <a href="https://www.facebook.com/cinestarbenavides?locale=es_LA" target="_blank">
+                        <span class="icon icon-fb"></span>
+                    </a>
+                    <a href="https://www.tiktok.com/@cinepolis.pe" target="_blank">
+                        <span class="icon icon-tk"></span>
+                    </a>
+                    <a href="https://www.youtube.com/@CinemarkPeru" target="_blank">
+                        <span class="icon icon-yt"></span>
+                    </a>
+                </nav>
+            </section>
+            <section>
+                <h3 class="tertiary">Enlaces rápidos</h3>
+                <ul>
+                    <li><a href="/">Inicio</a></li>
+                    <li><a href="/peliculas">Películas</a></li>
+                    <li><a href="/cines">Cines</a></li>
+                    <li><a href="/dulceria/combos">Dulcería</a></li>
+                    <li><a href="/promociones">Promociones</a></li>
+                </ul>
+            </section>
+            <section>
+                <h3 class="tertiary">Acerca de nosotros</h3>
+                <p>Somos el primer cine comprometido 100% con el medio ambiente. Salas bien cuidadas, compras sostenibles y experiencias inolvidables.</p>
+                <a href="/acerca-de-nosotros">Conócenos más &rightarrow;</a>
+            </section>
+        </section>
+        <section class="d-flex jc-between">
+            <button>
+               <span class="icon icon-theme"></span>Cambiar tema
+            </button>
+            <span>&copy; 2026 EcoCine. Todos los derechos reservados</span>
+            <span>Hecho con &#9825; por un mundo mejor</span>
+        </section>
     </footer>
     <script type="module" src="/static/scripts/router.js"></script>
 </body>
