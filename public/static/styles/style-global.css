@@ -12,12 +12,14 @@
     --color-highlight: #4fe8c2;
 }
 
-.secondary {
-    color: var(--color-secondary) !important;
-}
-.tertiary {
-    color: var(--color-tertiary) !important;
-}
+.secondary {color: var(--color-secondary) !important;}
+.tertiary {color: var(--color-tertiary) !important;}
+.white {color: var(--color-white) !important;}
+
+.bg-primary {background-color: var(--color-primary) !important;}
+.bg-secondary {background-color: var(--color-secondary) !important;}
+.bg-tertiary {background-color: var(--color-tertiary) !important;}
+
 * {
     box-sizing: border-box;
 }
@@ -43,6 +45,8 @@ h1, h2, h3 {
 header, footer{
     color: var(--color-white);
     background-color: var(--color-dark);
+    user-select: none;
+    p { user-select: text;}
 }
 
 header{
@@ -68,9 +72,17 @@ button {
     border: none;
     padding: 0;
     cursor: pointer;
+    &.c-center {
+        display: inline-flex !important;
+        flex-wrap: wrap;
+        gap: 0.25em 0.5rem;
+        align-items: center;
+        justify-content: center;
+    }
 }
 a {
     text-decoration: none;
+    margin: 0.25em 0;
 }
 button, a{
     display: inline-block;
@@ -80,6 +92,20 @@ button, a{
     transition: 0.3s;
     &:hover {
         scale: 1.2;
+    }
+}
+.btn {
+    padding: 0.5em;
+    border-radius: 0.75em;
+     border: 3px solid transparent;
+    &:hover, &:focus {
+        scale: 1.1 !important;
+        &.bg-primary {background-color: var(--color-dark) !important;}
+        &.bg-secondary {background-color: var(--color-primary) !important;}
+        &.bg-tertiary {background-color: var(--color-secondary) !important;}
+    }
+    &:focus {
+        border: 3px solid var(--color-tertiary);
     }
 }
 /* BRAND */
@@ -131,10 +157,20 @@ button, a{
 .j-left { justify-self: start;}
 .j-center { justify-self: center;}
 .j-right { justify-self: end;}
+
 .jc-between { justify-content: space-between;}
+.ai-center {align-items: center;}
+
 .d-none { display: none !important;}
-.d-flex { display: flex !important;}
-.d-block { display: block !important }
+.d-flex {
+    display: flex !important;
+    &.flex-v { flex-direction: column !important;}
+    &.flex-h { flex-direction: row !important;}
+    &.flex-v, &.flex-h { gap: 1rem;}
+}
+.d-block { display: block !important;}
+
+.gap-1 { gap: 1rem}
 
 @media (min-width: 576px) {
     .d-sm-none { display: none !important;}
